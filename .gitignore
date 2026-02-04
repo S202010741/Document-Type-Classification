@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model & weights
+*.pth
+*.pkl
+
+# Data
+data/
+*.csv
+*.tar.gz
+
+# Environment
+py310/
+.env
+.cache/
+.local/
+.ipython/
+
+# OS / Server
+.bash_history
+.python_history
+.gitconfig
